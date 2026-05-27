@@ -1,0 +1,6 @@
+shipmentId,vendorName,status,delayDays,slaMet,rfqDays,pipelineStage,responseDays,docsExpiryDays
+SHP-2001,Delta Cargo,On-Time,0,Yes,2,Screening,3,38
+SHP-2002,Blue Ocean,Delayed,2,No,5,Negotiation,10,15
+SHP-2003,North Freight,Critical,6,No,7,Contract,19,7
+SHP-2004,Prime Link,On-Time,0,Yes,3,Awarded,4,63
+SHP-2005,Alpha Movers,Delayed,4,No,6,Contract,15,12
